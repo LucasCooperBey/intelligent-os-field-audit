@@ -20,7 +20,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SUBMIT = "https://github.com/Lucface/intelligent-os-field-audit/issues/new?template=scorecard.md"
+SUBMIT = "https://github.com/LucasCooperBey/intelligent-os-field-audit/issues/new?template=scorecard.md"
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 PRIVATE = re.compile(r"/(?:Users|home|private|tmp)/|[A-Za-z]:\\|[\x00-\x08\x0b\x0c\x0e-\x1f]")
 DIM_IDS = ["D%d" % i for i in range(1, 13)]

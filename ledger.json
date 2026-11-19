@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated": "2026-10-31",
+  "updated": "2026-11-18",
   "maintainer": "Lucas Cooper-Bey",
   "review_days": 7,
   "methods": [
     { "version": "v1", "status": "current", "frozen": "2026-07-22", "tag": "method-v1" },
-    { "version": "v2", "status": "draft", "discussion": "https://github.com/Lucface/intelligent-os-field-audit/issues/2" }
+    { "version": "v2", "status": "draft", "discussion": "https://github.com/LucasCooperBey/intelligent-os-field-audit/issues/2" }
   ],
   "dimensions": [
     { "id": "D1", "short": "Ingress + voice", "full": "Channels a human can reach it through; live voice loop." },
@@ -36,7 +36,14 @@
       "issue": null,
       "ghost": { "against": null, "note": "same system scored 7/12 that morning (D7 was 4); the delta is the point of the method." },
       "note": null,
-      "corrections": []
+      "corrections": [
+        {
+          "at": "2026-11-18",
+          "dimension": null,
+          "score_changed": false,
+          "note": "The receipts address moved when the GitHub account was renamed from Lucface to LucasCooperBey, and GitHub Pages does not redirect the old address. The receipts are now at https://lucascooperbey.github.io/intelligent-os-field-audit/"
+        }
+      ]
     },
     {
       "n": 2,
@@ -58,6 +65,12 @@
           "dimension": "D11",
           "score_changed": false,
           "note": "The D11 receipt said the finance snapshot had never been produced; it exists for 2026-07 and 2026-08 outside the repo by house rule, with the August tail unreviewed (54 of 55 rows). Score stays 9; the reason is replaced."
+        },
+        {
+          "at": "2026-11-18",
+          "dimension": null,
+          "score_changed": false,
+          "note": "The receipts address moved when the GitHub account was renamed from Lucface to LucasCooperBey, and GitHub Pages does not redirect the old address. The receipts are now at https://lucascooperbey.github.io/intelligent-os-field-audit/ledger/002-lucface-t0-2026-09-25.html"
         }
       ]
     },

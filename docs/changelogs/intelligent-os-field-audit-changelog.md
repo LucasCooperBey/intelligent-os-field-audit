@@ -1,5 +1,13 @@
 # intelligent-os-field-audit changelog
 
+## 2026-11-18 (evening) | intelligent-os-field-audit · the README licence matches the root LICENSE, the dead receipts addresses get correction rows, and a stranger gets a quick start | 📝
+
+**Before → After:** the README said the method and prompt were MIT and the dossier text was reserved, while the root LICENSE (added 10-25) grants MIT on the whole repo; it now says MIT for everything and notes the inlined Apache ECharts 5.5.1 with its bundled ZRender and tslib headers. Entries 001 and 002 pointed their receipts at lucface.github.io, which stopped answering when the account was renamed; each gets a correction row naming the lucascooperbey.github.io address, since ledger.json is append-only. The submit, discussion and repo links outside the entries point at LucasCooperBey. The README gains a Quick start with the ledger check and the tests, and an Example output section.
+
+**Left alone on purpose:** the github.com/Lucface links inside entries 002 and 003, which redirect, and the historical links in this changelog and the issue fixture.
+
+**Proof:** `python3 scripts/render_ledger.py --check` prints LEDGER.md matches ledger.json; `python3 -m unittest discover -s tests` ran 50 tests, OK.
+
 ## 2026-10-02 (early morning) | intelligent-os-field-audit · the entry check catches IPv6 addresses, IPv4 addresses written with leading zeros or followed by a full stop, and temp-folder paths | 🔒
 
 **Before → After:** the automatic check on a new ledger issue passed several kinds of private detail as `ready_for_review`: an IPv4 address with a leading zero in an octet, an IPv4 address followed by a full stop or by a dotted port, any IPv6 address (alone, after a label and a colon, or followed by a colon or a port), and a path under a temp folder or the private system folder → each now gives `unsafe_extract`, and the comment still never quotes the matched text. An IPv6 address inside Tailscale's range is named as a Tailscale address, the same way its IPv4 range is.

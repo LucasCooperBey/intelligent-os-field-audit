@@ -1,9 +1,9 @@
 <!-- Generated from ledger.json by scripts/render_ledger.py. Edit ledger.json, never this file. -->
 # The Ledger
 
-The running record of harness shapes. Not a leaderboard: nobody wins a scorecard. Every entry is one builder's Intelligent OS, audited with [`prompt.md`](./prompt.md), receipts first. Post yours as an [issue](https://github.com/Lucface/intelligent-os-field-audit/issues/new?template=scorecard.md). Lucas Cooper-Bey reviews it within 7 days, and an accepted entry is appended to [`ledger.json`](./ledger.json). Entries are never rewritten; a correction is added under its entry.
+The running record of harness shapes. Not a leaderboard: nobody wins a scorecard. Every entry is one builder's Intelligent OS, audited with [`prompt.md`](./prompt.md), receipts first. Post yours as an [issue](https://github.com/LucasCooperBey/intelligent-os-field-audit/issues/new?template=scorecard.md). Lucas Cooper-Bey reviews it within 7 days, and an accepted entry is appended to [`ledger.json`](./ledger.json). Entries are never rewritten; a correction is added under its entry.
 
-Method: v1 is current (frozen 2026-07-22, tag `method-v1`); v2 is a draft open for input at https://github.com/Lucface/intelligent-os-field-audit/issues/2. Changes between versions: [`METHOD-CHANGELOG.md`](./METHOD-CHANGELOG.md). Updated 2026-10-31.
+Method: v1 is current (frozen 2026-07-22, tag `method-v1`); v2 is a draft open for input at https://github.com/LucasCooperBey/intelligent-os-field-audit/issues/2. Changes between versions: [`METHOD-CHANGELOG.md`](./METHOD-CHANGELOG.md). Updated 2026-11-18.
 
 | # | Date | Builder | System | Method | D1 | D2 | D3 | D4 | D5 | D6 | D7 | D8 | D9 | D10 | D11 | D12 | Leads | Shape, in one line |
 |---|------|---------|--------|--------|----|----|----|----|----|----|----|----|----|----|----|----|-------|--------------------|
@@ -32,8 +32,10 @@ Method: v1 is current (frozen 2026-07-22, tag `method-v1`); v2 is a draft open f
 - Ghost vs now (against entry 001): D1 +1, D3 -1, D4 -1, D6 -1, D9 -1, D11 -1, rest held; leads 8/12 to 7/12.
 - Note: Pre-registered T1 prediction: only D9 moves (8 to 9). Join deltas for this pair are appended after T1.
 - Correction (2026-09-25T16:40:00-07:00, D11, score unchanged): The D11 receipt said the finance snapshot had never been produced; it exists for 2026-07 and 2026-08 outside the repo by house rule, with the August tail unreviewed (54 of 55 rows). Score stays 9; the reason is replaced.
+- Correction (2026-11-18, score unchanged): The receipts address moved when the GitHub account was renamed from Lucface to LucasCooperBey, and GitHub Pages does not redirect the old address. The receipts are now at https://lucascooperbey.github.io/intelligent-os-field-audit/ledger/002-lucface-t0-2026-09-25.html
 
 ## Entry 001
 
 - Receipts: https://lucface.github.io/intelligent-os-field-audit/
 - Ghost vs now: same system scored 7/12 that morning (D7 was 4); the delta is the point of the method.
+- Correction (2026-11-18, score unchanged): The receipts address moved when the GitHub account was renamed from Lucface to LucasCooperBey, and GitHub Pages does not redirect the old address. The receipts are now at https://lucascooperbey.github.io/intelligent-os-field-audit/

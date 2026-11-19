@@ -4,11 +4,26 @@
 
 On 2026-07-22 a one-person "Intelligent OS" (the whole operating layer one builder runs around his AI tooling: memory with provenance, retrieval, skills, agents, scheduled autonomy, evals, security rails, business integration) audited itself against **G-Brain**, **Hermes Agent**, and **OpenClaw** across 12 dimensions, closed its biggest measured gap the same day, and re-graded itself that night. The dossier is the record: interactive charts, logic trees, a receipts-first scorecard, and the before/after ghost race.
 
-## Audit your own system
+## Quick start: audit your own system
 
 **October 11 local participant pilot:** [Private peer-night exercise v0.1.0](participant-pilot/v0.1.0/README.md) adds synthetic tasks, a claim checker and freshly pinned Hermes/OpenClaw release references. It is uncalibrated and unpublished. The July reference scores below remain historical; no current performance scores or admission cutoff have been established. Choosing an artifact walkthrough instead of the exercise is valid participation.
 
 [`prompt.md`](./prompt.md) is a paste-in prompt for Claude Code (best on Fable/Opus, max effort). It inventories what actually exists on your machine, scores the same 12 dimensions with receipts, calibrates against the same reference field, and renders you a dossier of your own.
+
+To check the ledger and run the tests on your own machine (Python 3.9 or newer, standard library only):
+
+```sh
+git clone https://github.com/LucasCooperBey/intelligent-os-field-audit
+cd intelligent-os-field-audit
+python3 scripts/render_ledger.py --check
+python3 -m unittest discover -s tests
+```
+
+The check prints `LEDGER.md matches ledger.json` and the tests end with `OK`. Running the audit itself needs Claude Code on the machine you audit.
+
+## Example output
+
+The [live dossier](https://lucascooperbey.github.io/intelligent-os-field-audit/) is one run of the method: the July 22 self-audit of the author's system against G-Brain, Hermes Agent and OpenClaw, with its receipts and the same-day re-grade. [`ledger/002-lucface-t0-2026-09-25.html`](./ledger/002-lucface-t0-2026-09-25.html) is the receipts page of ledger entry 002, the September 25 re-audit. A run of `prompt.md` renders a dossier of the same shape for your own system.
 
 ## The Ledger
 
@@ -41,4 +56,6 @@ Scores and rival receipts are date-stamped **2026-07-22** (public repos, release
 
 ## License
 
-Method + prompt: MIT. The dossier text is © Lucas Cooper-Bey, shared for reading.
+MIT, in [`LICENSE`](./LICENSE), for everything in this repo: the method, the prompt, the scripts, the tests and the dossier pages.
+
+`index.html` inlines Apache ECharts 5.5.1 to draw its charts. ECharts keeps its own license, the Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0), and it bundles ZRender and tslib; the license headers of all three stay in that script block.
